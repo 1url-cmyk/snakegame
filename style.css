@@ -1,0 +1,10 @@
+#gameCanvas {
+  background-color: #eee;
+  border: 1px solid black;
+}
+
+#score {
+  font-size: 20px;
+  margin-top: 10px;
+  text-align: center;
+}
